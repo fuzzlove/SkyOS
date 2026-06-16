@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <title>SKYOS concept: Navigation Orbit</title>
+  <desc>More literal navigation ring system; rejected as less distinctive at small sizes.</desc>
+  <rect width="1024" height="1024" rx="228" fill="#071426"/>
+  <circle cx="512" cy="512" r="300" fill="none" stroke="#53B8FF" stroke-width="32" opacity=".55"/><path d="M702 292 C486 190 326 284 358 420 C396 578 690 484 682 632 C672 812 412 824 304 690" fill="none" stroke="#F8FBFF" stroke-width="122" stroke-linecap="round"/><circle cx="740" cy="284" r="30" fill="#DDE8F6"/>
+</svg>

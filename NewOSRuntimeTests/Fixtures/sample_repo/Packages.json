@@ -1,0 +1,20 @@
+{
+  "id": "fixture-main",
+  "name": "Fixture Repo",
+  "release": "Suite: test\nComponent: simulated",
+  "packages": [
+    {
+      "id": "com.fixture.theme",
+      "name": "Fixture Theme",
+      "version": "1.0",
+      "description": "Compatible SKYOS theme fixture.",
+      "dependencies": [],
+      "conflicts": [],
+      "assets": ["/Library/Themes/Fixture.theme"],
+      "postinstallScript": "touch /Library/Themes/Fixture.theme/installed",
+      "permissions": [],
+      "compatibility": "Compatible",
+      "unsupportedPayloads": []
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <title>SKYOS concept: Atmospheric Peak</title>
+  <desc>Altitude-inspired peak; rejected because it reads less directly as SKYOS.</desc>
+  <rect width="1024" height="1024" rx="228" fill="#071426"/>
+  <path d="M204 720 L512 242 L820 720 Z" fill="none" stroke="#F8FBFF" stroke-width="118" stroke-linejoin="round"/><path d="M250 718 C430 624 632 624 776 718" fill="none" stroke="#53B8FF" stroke-width="30" opacity=".75"/><path d="M512 242 L512 720" stroke="#0B1D35" stroke-width="52" opacity=".82"/>
+</svg>

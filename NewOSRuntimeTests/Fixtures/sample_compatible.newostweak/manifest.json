@@ -1,0 +1,17 @@
+{
+  "id": "com.fixture.tweak.compatible",
+  "name": "Fixture Compatible Tweak",
+  "version": "1.0",
+  "targets": ["springBoard", "settings", "apps"],
+  "hooks": ["onAppLaunch", "onIconRender", "onPermissionRequest"],
+  "preferences": {
+    "enabled": "true",
+    "accent": "blue"
+  },
+  "scriptName": "tweak.js",
+  "permissions": ["camera"],
+  "dependencies": [],
+  "conflicts": [],
+  "compatibility": "Compatible",
+  "storageNamespace": "tweak.com.fixture.tweak.compatible"
+}

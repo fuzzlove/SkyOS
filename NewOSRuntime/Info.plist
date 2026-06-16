@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDisplayName</key>
+	<string>SKYOS</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIcons</key>
+	<dict>
+		<key>CFBundlePrimaryIcon</key>
+		<dict>
+			<key>CFBundleIconFiles</key>
+			<array>
+				<string>AppIcon20x20</string>
+				<string>AppIcon29x29</string>
+				<string>AppIcon40x40</string>
+				<string>AppIcon60x60</string>
+			</array>
+			<key>UIPrerenderedIcon</key>
+			<false/>
+		</dict>
+	</dict>
+	<key>CFBundleIcons~ipad</key>
+	<dict>
+		<key>CFBundlePrimaryIcon</key>
+		<dict>
+			<key>CFBundleIconFiles</key>
+			<array>
+				<string>AppIcon20x20</string>
+				<string>AppIcon29x29</string>
+				<string>AppIcon40x40</string>
+				<string>AppIcon76x76</string>
+				<string>AppIcon83.5x83.5</string>
+			</array>
+			<key>UIPrerenderedIcon</key>
+			<false/>
+		</dict>
+	</dict>
+	<key>CFBundleIdentifier</key>
+	<string>com.liquidsky.skyos</string>
+	<key>CFBundleName</key>
+	<string>SKYOS</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.0</string>
+	<key>CFBundleVersion</key>
+	<string>1</string>
+	<key>UILaunchScreen</key>
+	<dict>
+		<key>UIImageName</key>
+		<string>SKYOSBrandMark</string>
+	</dict>
+	<key>NSCameraUsageDescription</key>
+	<string>SKYOS Camera uses the camera only when you open the simulated Camera app.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>SKYOS Voice Memos uses the microphone only when you start recording.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>SKYOS Photos shows only photos you select or authorize.</string>
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>SKYOS Camera can save captured demo photos when you choose to allow it.</string>
+	<key>NSContactsUsageDescription</key>
+	<string>SKYOS Contacts displays your contacts only after you request access.</string>
+	<key>NSCalendarsFullAccessUsageDescription</key>
+	<string>SKYOS Calendar reads and writes events only from the simulated Calendar feature.</string>
+	<key>NSRemindersFullAccessUsageDescription</key>
+	<string>SKYOS Calendar can access reminders only when you request that feature.</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>SKYOS Maps uses location only while the simulated Maps app is open.</string>
+	<key>NSMotionUsageDescription</key>
+	<string>SKYOS can show motion data only in features you explicitly open.</string>
+	<key>NSBluetoothAlwaysUsageDescription</key>
+	<string>SKYOS Bluetooth demos request access only from simulated Bluetooth features.</string>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>SKYOS local network demos use Bonjour only after user action.</string>
+	<key>NSHealthShareUsageDescription</key>
+	<string>SKYOS optional Health demos can read limited health data when authorized.</string>
+	<key>NSAppleMusicUsageDescription</key>
+	<string>SKYOS media demos access music only when authorized.</string>
+</dict>
+</plist>

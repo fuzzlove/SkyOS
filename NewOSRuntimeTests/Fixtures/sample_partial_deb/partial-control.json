@@ -1,0 +1,7 @@
+{
+  "Package": "com.fixture.partial",
+  "Name": "Fixture Partial Deb",
+  "Version": "1.0",
+  "UnsupportedPayloads": ["Library/MobileSubstrate/DynamicLibraries/Native.dylib"],
+  "Compatibility": "Partial"
+}

@@ -1,0 +1,21 @@
+# Xcode local build output
+DerivedData*/
+*.xcarchive/
+
+# Packaged binaries are attached to GitHub releases.
+dist/*.ipa
+dist/*.ipa.sha256
+dist/*.xcarchive/
+
+# macOS/editor noise
+.DS_Store
+*.swp
+*.swo
+
+# Swift Package Manager local state
+.build/
+.swiftpm/
+
+# Xcode user-local state
+*.xcuserstate
+xcuserdata/

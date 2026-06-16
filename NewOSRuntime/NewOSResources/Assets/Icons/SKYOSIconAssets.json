@@ -1,0 +1,24 @@
+{
+  "sourceSize": 1024,
+  "style": "Icon System v2",
+  "policy": "Original SKYOS artwork. No Apple-extracted system icons are bundled.",
+  "icons": [
+    { "displayName": "Phone", "bundleLikeID": "com.liquidsky.skyos.phone", "iconAssetName": "skyos-phone-v2", "firstPage": false, "fallback": false },
+    { "displayName": "Messages", "bundleLikeID": "com.liquidsky.skyos.messages", "iconAssetName": "skyos-messages-v2", "firstPage": false, "fallback": false },
+    { "displayName": "Mail", "bundleLikeID": "com.liquidsky.skyos.mail", "iconAssetName": "skyos-mail-v2", "firstPage": false, "fallback": false },
+    { "displayName": "Safari", "bundleLikeID": "com.liquidsky.skyos.safari", "iconAssetName": "skyos-safari-v2", "firstPage": true, "fallback": false },
+    { "displayName": "Camera", "bundleLikeID": "com.liquidsky.skyos.camera", "iconAssetName": "skyos-camera-v2", "firstPage": true, "fallback": false },
+    { "displayName": "Photos", "bundleLikeID": "com.liquidsky.skyos.photos", "iconAssetName": "skyos-photos-v2", "firstPage": true, "fallback": false },
+    { "displayName": "Files", "bundleLikeID": "com.liquidsky.skyos.files", "iconAssetName": "skyos-files-v2", "firstPage": true, "fallback": false },
+    { "displayName": "Settings", "bundleLikeID": "com.liquidsky.skyos.settings", "iconAssetName": "skyos-settings-v2", "firstPage": true, "fallback": false },
+    { "displayName": "Notes", "bundleLikeID": "com.liquidsky.skyos.notes", "iconAssetName": "skyos-notes-v2", "firstPage": true, "fallback": false },
+    { "displayName": "Calendar", "bundleLikeID": "com.liquidsky.skyos.calendar", "iconAssetName": "skyos-calendar-v2", "firstPage": false, "fallback": false },
+    { "displayName": "Clock", "bundleLikeID": "com.liquidsky.skyos.clock", "iconAssetName": "skyos-clock-v2", "firstPage": false, "fallback": false },
+    { "displayName": "Maps", "bundleLikeID": "com.liquidsky.skyos.maps", "iconAssetName": "skyos-maps-v2", "firstPage": false, "fallback": false },
+    { "displayName": "Music", "bundleLikeID": "com.liquidsky.skyos.music", "iconAssetName": "skyos-music-v2", "firstPage": false, "fallback": false },
+    { "displayName": "Store", "bundleLikeID": "com.liquidsky.skyos.store", "iconAssetName": "skyos-store-v2", "firstPage": false, "fallback": false },
+    { "displayName": "Terminal", "bundleLikeID": "com.liquidsky.skyos.terminal", "iconAssetName": "skyos-terminal-v2", "firstPage": true, "fallback": false },
+    { "displayName": "SKYOS Files", "bundleLikeID": "com.liquidsky.skyos.files", "iconAssetName": "skyos-files-v2", "firstPage": true, "fallback": false },
+    { "displayName": "SKYOS Settings", "bundleLikeID": "com.liquidsky.skyos.settings", "iconAssetName": "skyos-settings-v2", "firstPage": true, "fallback": false }
+  ]
+}

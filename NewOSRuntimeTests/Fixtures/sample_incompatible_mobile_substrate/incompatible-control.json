@@ -1,0 +1,7 @@
+{
+  "Package": "com.fixture.incompatible",
+  "Name": "Fixture Native Substrate Package",
+  "Version": "1.0",
+  "UnsupportedPayloads": ["Native.dylib", "LaunchDaemon.plist"],
+  "Compatibility": "Incompatible"
+}

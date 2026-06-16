@@ -1,0 +1,16 @@
+[
+  "/Applications",
+  "/Library",
+  "/Library/MobileSubstrate",
+  "/Library/MobileSubstrate/DynamicLibraries",
+  "/Library/Themes",
+  "/System",
+  "/System/Library",
+  "/var",
+  "/var/mobile",
+  "/var/mobile/Library",
+  "/var/lib",
+  "/var/lib/dpkg",
+  "/etc",
+  "/etc/apt"
+]
